@@ -1,5 +1,5 @@
 {
-  "name": "usensedata-mcp-server-query-china-company",
+  "name": "@iflow-mcp/usensedata-mcp-server-query-china-company",
   "version": "0.0.8",
   "main": "./build/index.js",
   "type": "module",
